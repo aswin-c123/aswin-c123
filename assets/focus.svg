@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210" role="img" aria-label="Current focus: software engineering 90%, DSA 80%, AI/ML 75%, backend 65%, web 60%">
+<style>
+.lbl{font:400 13px 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;fill:#a8a8a8} .pct{font:600 13px 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;fill:#e8e6e3}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.bar{transform-origin:300px 0;animation:grow 1.4s cubic-bezier(.2,.8,.2,1) both}
+</style>
+<rect x="0.5" y="0.5" width="899" height="209" rx="4" fill="#0a0a0a" stroke="#1f1f1f"/>
+<text x="24" y="26" style="font:400 12px 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" fill="#8a8a8a">~/current-focus</text>
+<text x="24" y="54" class="lbl">software engineering</text>
+<rect x="300" y="43" width="360" height="12" fill="#111"/>
+<rect x="300" y="43" width="324" height="12" fill="#e8e6e3" class="bar" style="animation-delay:0.0s"/>
+<text x="876" y="54" text-anchor="end" class="pct">90%</text>
+<text x="24" y="84" class="lbl">dsa &amp; problem solving</text>
+<rect x="300" y="73" width="360" height="12" fill="#111"/>
+<rect x="300" y="73" width="288" height="12" fill="#e8e6e3" class="bar" style="animation-delay:0.15s"/>
+<text x="876" y="84" text-anchor="end" class="pct">80%</text>
+<text x="24" y="114" class="lbl">ai / machine learning</text>
+<rect x="300" y="103" width="360" height="12" fill="#111"/>
+<rect x="300" y="103" width="270" height="12" fill="#e8e6e3" class="bar" style="animation-delay:0.3s"/>
+<text x="876" y="114" text-anchor="end" class="pct">75%</text>
+<text x="24" y="144" class="lbl">backend development</text>
+<rect x="300" y="133" width="360" height="12" fill="#111"/>
+<rect x="300" y="133" width="234" height="12" fill="#e8e6e3" class="bar" style="animation-delay:0.44999999999999996s"/>
+<text x="876" y="144" text-anchor="end" class="pct">65%</text>
+<text x="24" y="174" class="lbl">web development</text>
+<rect x="300" y="163" width="360" height="12" fill="#111"/>
+<rect x="300" y="163" width="216" height="12" fill="#e8e6e3" class="bar" style="animation-delay:0.6s"/>
+<text x="876" y="174" text-anchor="end" class="pct">60%</text>
+</svg>

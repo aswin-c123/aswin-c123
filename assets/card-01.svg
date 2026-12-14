@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="230" viewBox="0 0 290 230" role="img" aria-label="AI Snake Game">
+<style>
+@keyframes glow{0%,100%{stroke:#1f1f1f}50%{stroke:#4a1d1f}}
+.frame{animation:glow 4s ease-in-out infinite;animation-delay:0.0s}
+</style>
+<rect x="0.5" y="0.5" width="289" height="229" rx="4" fill="#0a0a0a" class="frame" stroke="#1f1f1f"/>
+<text x="22" y="52" style="font:700 40px 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" fill="#2a2a2a">01</text>
+<text x="22" y="86" style="font:700 19px 'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif" fill="#ffffff">AI Snake Game</text>
+<text x="22" y="114" style="font:400 13px 'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif" fill="#a8a8a8"><tspan x="22" dy="0">A Deep Q-Learning agent that</tspan><tspan x="22" dy="19">learns Snake from scratch: 11-</tspan><tspan x="22" dy="19">feature state, 2-layer network,</tspan><tspan x="22" dy="19">100k experience replay.</tspan></text>
+<line x1="22" y1="194" x2="268" y2="194" stroke="#1f1f1f"/>
+<text x="22" y="213" style="font:400 9.5px 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;letter-spacing:.5px" fill="#8a8a8a">PYTORCH · PYGAME · DQN</text>
+<text x="268" y="213" text-anchor="end" style="font:600 13px 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" fill="#e5484d">→</text>
+</svg>

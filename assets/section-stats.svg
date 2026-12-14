@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="44" viewBox="0 0 900 44" role="img" aria-label="05 — STATS">
+<rect width="900" height="44" fill="#050505"/>
+<text x="24" y="27" style="font:600 12.5px 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;letter-spacing:3px" fill="#e5484d">05 — STATS</text>
+<text x="876" y="27" text-anchor="end" style="font:400 12px 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" fill="#8a8a8a">live from GitHub</text>
+<line x1="24" y1="40" x2="876" y2="40" stroke="#1f1f1f"/>
+</svg>

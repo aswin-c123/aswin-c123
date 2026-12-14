@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-label="Aswin C. Building AI agents and practical software.">
+<style>
+.name{font:700 78px 'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif;letter-spacing:-2px;fill:#fff}
+.tag{font:500 16px 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;fill:#e8e6e3}
+.meta{font:400 12.5px 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;fill:#8a8a8a}
+@keyframes type{0%{width:0}45%{width:403.2px}85%{width:403.2px}100%{width:0}}
+@keyframes caret{0%{transform:translateX(0)}45%{transform:translateX(393.6px)}85%{transform:translateX(393.6px)}100%{transform:translateX(0)}}
+@keyframes blink{50%{opacity:0}}
+#clip rect{animation:type 6s steps(41) infinite}
+.caret{animation:caret 6s steps(41) infinite}
+.caret rect{animation:blink .9s steps(1) infinite}
+@keyframes pulse{50%{opacity:.35}}
+.dot{animation:pulse 2s ease-in-out infinite}
+</style>
+<rect width="900" height="190" fill="#050505"/>
+<text x="24" y="96" class="name">ASWIN C<tspan fill="#e5484d">.</tspan></text>
+<clipPath id="clip"><rect x="24" y="118" width="0" height="30"/></clipPath>
+<text x="24" y="140" class="tag" clip-path="url(#clip)" textLength="393.6" lengthAdjust="spacingAndGlyphs"><tspan fill="#e5484d">$</tspan> building AI agents &amp; practical software</text>
+<g class="caret"><rect x="26" y="125" width="9" height="19" fill="#e5484d"/></g>
+<text x="876" y="78" text-anchor="end" class="meta">software engineer <tspan fill="#e8e6e3">· AI / ML</tspan></text>
+<text x="876" y="100" text-anchor="end" class="meta">status <tspan fill="#46a758" class="dot">●</tspan> <tspan fill="#46a758">open to work</tspan></text>
+<line x1="24" y1="172" x2="876" y2="172" stroke="#1f1f1f"/>
+</svg>
