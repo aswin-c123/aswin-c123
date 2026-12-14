@@ -8,6 +8,8 @@
 <a href="https://github.com/aswin-c123?tab=followers"><img src="https://img.shields.io/github/followers/aswin-c123?label=FOLLOWERS&style=flat-square&labelColor=0a0a0a&color=e5484d" alt="Followers" /></a>
 <a href="https://github.com/aswin-c123?tab=repositories"><img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-46a758?style=flat-square&labelColor=0a0a0a" alt="Open to work" /></a>
 
+<img src="assets/stats-strip.svg" width="100%" alt="16 public repos · 3 pinned builds · AI/ML focus · latest experiment: DQN" />
+
 </div>
 
 <img src="assets/section-about.svg" width="100%" alt="01 — About" />
